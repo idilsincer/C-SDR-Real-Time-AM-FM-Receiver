@@ -1,0 +1,1446 @@
+Start testing: Nov 29 21:53 +03
+----------------------------------------------------------
+1/53 Testing: SyntheticSignalSource.ReportsNameAndConfiguration
+1/53 Test: SyntheticSignalSource.ReportsNameAndConfiguration
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.ReportsNameAndConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.ReportsNameAndConfiguration" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.ReportsNameAndConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.ReportsNameAndConfiguration
+[       OK ] SyntheticSignalSource.ReportsNameAndConfiguration (0 ms)
+[----------] 1 test from SyntheticSignalSource (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.ReportsNameAndConfiguration" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.ReportsNameAndConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/53 Testing: SyntheticSignalSource.GeneratesRequestedSampleCount
+2/53 Test: SyntheticSignalSource.GeneratesRequestedSampleCount
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.GeneratesRequestedSampleCount" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.GeneratesRequestedSampleCount" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.GeneratesRequestedSampleCount
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.GeneratesRequestedSampleCount
+[       OK ] SyntheticSignalSource.GeneratesRequestedSampleCount (0 ms)
+[----------] 1 test from SyntheticSignalSource (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.GeneratesRequestedSampleCount" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.GeneratesRequestedSampleCount" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/53 Testing: SyntheticSignalSource.ReadBeforeOpenThrows
+3/53 Test: SyntheticSignalSource.ReadBeforeOpenThrows
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.ReadBeforeOpenThrows" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.ReadBeforeOpenThrows" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.ReadBeforeOpenThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.ReadBeforeOpenThrows
+[       OK ] SyntheticSignalSource.ReadBeforeOpenThrows (0 ms)
+[----------] 1 test from SyntheticSignalSource (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.ReadBeforeOpenThrows" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.ReadBeforeOpenThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/53 Testing: SyntheticSignalSource.IsDeterministicForGivenSeed
+4/53 Test: SyntheticSignalSource.IsDeterministicForGivenSeed
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.IsDeterministicForGivenSeed" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.IsDeterministicForGivenSeed" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.IsDeterministicForGivenSeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.IsDeterministicForGivenSeed
+[       OK ] SyntheticSignalSource.IsDeterministicForGivenSeed (3 ms)
+[----------] 1 test from SyntheticSignalSource (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.IsDeterministicForGivenSeed" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.IsDeterministicForGivenSeed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/53 Testing: SyntheticSignalSource.DifferentSeedsGiveDifferentNoise
+5/53 Test: SyntheticSignalSource.DifferentSeedsGiveDifferentNoise
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.DifferentSeedsGiveDifferentNoise" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.DifferentSeedsGiveDifferentNoise" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.DifferentSeedsGiveDifferentNoise
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.DifferentSeedsGiveDifferentNoise
+[       OK ] SyntheticSignalSource.DifferentSeedsGiveDifferentNoise (0 ms)
+[----------] 1 test from SyntheticSignalSource (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.DifferentSeedsGiveDifferentNoise" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.DifferentSeedsGiveDifferentNoise" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/53 Testing: SyntheticSignalSource.IsContinuousAcrossReadCalls
+6/53 Test: SyntheticSignalSource.IsContinuousAcrossReadCalls
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.IsContinuousAcrossReadCalls" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.IsContinuousAcrossReadCalls" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.IsContinuousAcrossReadCalls
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.IsContinuousAcrossReadCalls
+[       OK ] SyntheticSignalSource.IsContinuousAcrossReadCalls (3 ms)
+[----------] 1 test from SyntheticSignalSource (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.IsContinuousAcrossReadCalls" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.IsContinuousAcrossReadCalls" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/53 Testing: SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope
+7/53 Test: SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope
+[       OK ] SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope (0 ms)
+[----------] 1 test from SyntheticSignalSource (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.UnmodulatedCarrierHasConstantEnvelope" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/53 Testing: SyntheticSignalSource.AmEnvelopeMatchesModulationDepth
+8/53 Test: SyntheticSignalSource.AmEnvelopeMatchesModulationDepth
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.AmEnvelopeMatchesModulationDepth" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.AmEnvelopeMatchesModulationDepth" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.AmEnvelopeMatchesModulationDepth
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.AmEnvelopeMatchesModulationDepth
+[       OK ] SyntheticSignalSource.AmEnvelopeMatchesModulationDepth (5 ms)
+[----------] 1 test from SyntheticSignalSource (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.AmEnvelopeMatchesModulationDepth" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.AmEnvelopeMatchesModulationDepth" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/53 Testing: SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation
+9/53 Test: SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation
+[       OK ] SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation (6 ms)
+[----------] 1 test from SyntheticSignalSource (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.FmInstantaneousFrequencyTracksModulation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/53 Testing: SyntheticSignalSource.NoiseHasConfiguredStandardDeviation
+10/53 Test: SyntheticSignalSource.NoiseHasConfiguredStandardDeviation
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.NoiseHasConfiguredStandardDeviation" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.NoiseHasConfiguredStandardDeviation" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.NoiseHasConfiguredStandardDeviation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.NoiseHasConfiguredStandardDeviation
+[       OK ] SyntheticSignalSource.NoiseHasConfiguredStandardDeviation (6 ms)
+[----------] 1 test from SyntheticSignalSource (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.NoiseHasConfiguredStandardDeviation" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.NoiseHasConfiguredStandardDeviation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/53 Testing: SyntheticSignalSource.RejectsInvalidConfigurations
+11/53 Test: SyntheticSignalSource.RejectsInvalidConfigurations
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_synthetic_source" "--gtest_filter=SyntheticSignalSource.RejectsInvalidConfigurations" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SyntheticSignalSource.RejectsInvalidConfigurations" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SyntheticSignalSource.RejectsInvalidConfigurations
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SyntheticSignalSource
+[ RUN      ] SyntheticSignalSource.RejectsInvalidConfigurations
+[       OK ] SyntheticSignalSource.RejectsInvalidConfigurations (0 ms)
+[----------] 1 test from SyntheticSignalSource (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SyntheticSignalSource.RejectsInvalidConfigurations" end time: Nov 29 21:53 +03
+"SyntheticSignalSource.RejectsInvalidConfigurations" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/53 Testing: SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder
+12/53 Test: SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder
+[       OK ] SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.MapsBinsToFrequencyInCenteredOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/53 Testing: SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder
+13/53 Test: SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder
+[       OK ] SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.MapsBinsToFrequencyInNaturalFftOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/53 Testing: SpectrumAnalyzer.FindsToneAtPositiveFrequency
+14/53 Test: SpectrumAnalyzer.FindsToneAtPositiveFrequency
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.FindsToneAtPositiveFrequency" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.FindsToneAtPositiveFrequency" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.FindsToneAtPositiveFrequency
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.FindsToneAtPositiveFrequency
+[       OK ] SpectrumAnalyzer.FindsToneAtPositiveFrequency (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.FindsToneAtPositiveFrequency" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.FindsToneAtPositiveFrequency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/53 Testing: SpectrumAnalyzer.FindsToneAtNegativeFrequency
+15/53 Test: SpectrumAnalyzer.FindsToneAtNegativeFrequency
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.FindsToneAtNegativeFrequency" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.FindsToneAtNegativeFrequency" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.FindsToneAtNegativeFrequency
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.FindsToneAtNegativeFrequency
+[       OK ] SpectrumAnalyzer.FindsToneAtNegativeFrequency (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.FindsToneAtNegativeFrequency" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.FindsToneAtNegativeFrequency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/53 Testing: SpectrumAnalyzer.ReportsPowerRelativeToFullScale
+16/53 Test: SpectrumAnalyzer.ReportsPowerRelativeToFullScale
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.ReportsPowerRelativeToFullScale" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.ReportsPowerRelativeToFullScale" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.ReportsPowerRelativeToFullScale
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.ReportsPowerRelativeToFullScale
+[       OK ] SpectrumAnalyzer.ReportsPowerRelativeToFullScale (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.ReportsPowerRelativeToFullScale" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.ReportsPowerRelativeToFullScale" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/53 Testing: SpectrumAnalyzer.FindsStrongestOfTwoTones
+17/53 Test: SpectrumAnalyzer.FindsStrongestOfTwoTones
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.FindsStrongestOfTwoTones" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.FindsStrongestOfTwoTones" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.FindsStrongestOfTwoTones
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.FindsStrongestOfTwoTones
+[       OK ] SpectrumAnalyzer.FindsStrongestOfTwoTones (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.FindsStrongestOfTwoTones" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.FindsStrongestOfTwoTones" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/53 Testing: SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum
+18/53 Test: SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum
+[       OK ] SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum (2 ms)
+[----------] 1 test from SpectrumAnalyzer (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.ExponentialAveragingConvergesToStaticSpectrum" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/53 Testing: SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges
+19/53 Test: SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges
+[       OK ] SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.ExponentialAveragingSmoothsFrameToFrameChanges" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/53 Testing: SpectrumAnalyzer.RejectsUndersizedInput
+20/53 Test: SpectrumAnalyzer.RejectsUndersizedInput
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.RejectsUndersizedInput" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.RejectsUndersizedInput" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.RejectsUndersizedInput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.RejectsUndersizedInput
+[       OK ] SpectrumAnalyzer.RejectsUndersizedInput (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.RejectsUndersizedInput" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.RejectsUndersizedInput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/53 Testing: SpectrumAnalyzer.RejectsInvalidConfiguration
+21/53 Test: SpectrumAnalyzer.RejectsInvalidConfiguration
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_spectrum_analyzer" "--gtest_filter=SpectrumAnalyzer.RejectsInvalidConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SpectrumAnalyzer.RejectsInvalidConfiguration" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SpectrumAnalyzer.RejectsInvalidConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SpectrumAnalyzer
+[ RUN      ] SpectrumAnalyzer.RejectsInvalidConfiguration
+[       OK ] SpectrumAnalyzer.RejectsInvalidConfiguration (0 ms)
+[----------] 1 test from SpectrumAnalyzer (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SpectrumAnalyzer.RejectsInvalidConfiguration" end time: Nov 29 21:53 +03
+"SpectrumAnalyzer.RejectsInvalidConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/53 Testing: FirDesign.HasUnityDcGainAndLinearPhaseSymmetry
+22/53 Test: FirDesign.HasUnityDcGainAndLinearPhaseSymmetry
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=FirDesign.HasUnityDcGainAndLinearPhaseSymmetry" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FirDesign.HasUnityDcGainAndLinearPhaseSymmetry" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FirDesign.HasUnityDcGainAndLinearPhaseSymmetry
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FirDesign
+[ RUN      ] FirDesign.HasUnityDcGainAndLinearPhaseSymmetry
+[       OK ] FirDesign.HasUnityDcGainAndLinearPhaseSymmetry (0 ms)
+[----------] 1 test from FirDesign (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FirDesign.HasUnityDcGainAndLinearPhaseSymmetry" end time: Nov 29 21:53 +03
+"FirDesign.HasUnityDcGainAndLinearPhaseSymmetry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/53 Testing: FirDesign.RejectsInvalidSpecifications
+23/53 Test: FirDesign.RejectsInvalidSpecifications
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=FirDesign.RejectsInvalidSpecifications" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FirDesign.RejectsInvalidSpecifications" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FirDesign.RejectsInvalidSpecifications
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FirDesign
+[ RUN      ] FirDesign.RejectsInvalidSpecifications
+[       OK ] FirDesign.RejectsInvalidSpecifications (0 ms)
+[----------] 1 test from FirDesign (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FirDesign.RejectsInvalidSpecifications" end time: Nov 29 21:53 +03
+"FirDesign.RejectsInvalidSpecifications" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/53 Testing: ComplexFirFilter.PassesDcAndRejectsOutOfBandTone
+24/53 Test: ComplexFirFilter.PassesDcAndRejectsOutOfBandTone
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=ComplexFirFilter.PassesDcAndRejectsOutOfBandTone" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"ComplexFirFilter.PassesDcAndRejectsOutOfBandTone" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = ComplexFirFilter.PassesDcAndRejectsOutOfBandTone
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ComplexFirFilter
+[ RUN      ] ComplexFirFilter.PassesDcAndRejectsOutOfBandTone
+[       OK ] ComplexFirFilter.PassesDcAndRejectsOutOfBandTone (12 ms)
+[----------] 1 test from ComplexFirFilter (12 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (12 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ComplexFirFilter.PassesDcAndRejectsOutOfBandTone" end time: Nov 29 21:53 +03
+"ComplexFirFilter.PassesDcAndRejectsOutOfBandTone" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/53 Testing: ComplexFirFilter.BlockSizeDoesNotChangeTheResult
+25/53 Test: ComplexFirFilter.BlockSizeDoesNotChangeTheResult
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=ComplexFirFilter.BlockSizeDoesNotChangeTheResult" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"ComplexFirFilter.BlockSizeDoesNotChangeTheResult" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = ComplexFirFilter.BlockSizeDoesNotChangeTheResult
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ComplexFirFilter
+[ RUN      ] ComplexFirFilter.BlockSizeDoesNotChangeTheResult
+[       OK ] ComplexFirFilter.BlockSizeDoesNotChangeTheResult (1 ms)
+[----------] 1 test from ComplexFirFilter (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ComplexFirFilter.BlockSizeDoesNotChangeTheResult" end time: Nov 29 21:53 +03
+"ComplexFirFilter.BlockSizeDoesNotChangeTheResult" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/53 Testing: ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone
+26/53 Test: ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ComplexDecimator
+[ RUN      ] ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone
+[       OK ] ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone (19 ms)
+[----------] 1 test from ComplexDecimator (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (19 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone" end time: Nov 29 21:53 +03
+"ComplexDecimator.ProducesOneSamplePerFactorAndPreservesTone" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/53 Testing: ComplexDecimator.RejectsZeroFactor
+27/53 Test: ComplexDecimator.RejectsZeroFactor
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=ComplexDecimator.RejectsZeroFactor" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"ComplexDecimator.RejectsZeroFactor" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = ComplexDecimator.RejectsZeroFactor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ComplexDecimator
+[ RUN      ] ComplexDecimator.RejectsZeroFactor
+[       OK ] ComplexDecimator.RejectsZeroFactor (0 ms)
+[----------] 1 test from ComplexDecimator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ComplexDecimator.RejectsZeroFactor" end time: Nov 29 21:53 +03
+"ComplexDecimator.RejectsZeroFactor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/53 Testing: FrequencyShifter.BringsOffsetToneToDc
+28/53 Test: FrequencyShifter.BringsOffsetToneToDc
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=FrequencyShifter.BringsOffsetToneToDc" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FrequencyShifter.BringsOffsetToneToDc" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FrequencyShifter.BringsOffsetToneToDc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrequencyShifter
+[ RUN      ] FrequencyShifter.BringsOffsetToneToDc
+[       OK ] FrequencyShifter.BringsOffsetToneToDc (0 ms)
+[----------] 1 test from FrequencyShifter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FrequencyShifter.BringsOffsetToneToDc" end time: Nov 29 21:53 +03
+"FrequencyShifter.BringsOffsetToneToDc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/53 Testing: FrequencyShifter.RejectsOutOfRangeOffset
+29/53 Test: FrequencyShifter.RejectsOutOfRangeOffset
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=FrequencyShifter.RejectsOutOfRangeOffset" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FrequencyShifter.RejectsOutOfRangeOffset" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FrequencyShifter.RejectsOutOfRangeOffset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrequencyShifter
+[ RUN      ] FrequencyShifter.RejectsOutOfRangeOffset
+[       OK ] FrequencyShifter.RejectsOutOfRangeOffset (0 ms)
+[----------] 1 test from FrequencyShifter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FrequencyShifter.RejectsOutOfRangeOffset" end time: Nov 29 21:53 +03
+"FrequencyShifter.RejectsOutOfRangeOffset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/53 Testing: LinearResampler.PreservesToneAmplitudeAndRate
+30/53 Test: LinearResampler.PreservesToneAmplitudeAndRate
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=LinearResampler.PreservesToneAmplitudeAndRate" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"LinearResampler.PreservesToneAmplitudeAndRate" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearResampler.PreservesToneAmplitudeAndRate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearResampler
+[ RUN      ] LinearResampler.PreservesToneAmplitudeAndRate
+[       OK ] LinearResampler.PreservesToneAmplitudeAndRate (1 ms)
+[----------] 1 test from LinearResampler (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LinearResampler.PreservesToneAmplitudeAndRate" end time: Nov 29 21:53 +03
+"LinearResampler.PreservesToneAmplitudeAndRate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/53 Testing: LinearResampler.DownsamplingPreservesFrequency
+31/53 Test: LinearResampler.DownsamplingPreservesFrequency
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=LinearResampler.DownsamplingPreservesFrequency" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"LinearResampler.DownsamplingPreservesFrequency" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearResampler.DownsamplingPreservesFrequency
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearResampler
+[ RUN      ] LinearResampler.DownsamplingPreservesFrequency
+[       OK ] LinearResampler.DownsamplingPreservesFrequency (2 ms)
+[----------] 1 test from LinearResampler (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LinearResampler.DownsamplingPreservesFrequency" end time: Nov 29 21:53 +03
+"LinearResampler.DownsamplingPreservesFrequency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/53 Testing: LinearResampler.ConstantInputStaysConstant
+32/53 Test: LinearResampler.ConstantInputStaysConstant
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks" "--gtest_filter=LinearResampler.ConstantInputStaysConstant" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"LinearResampler.ConstantInputStaysConstant" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearResampler.ConstantInputStaysConstant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearResampler
+[ RUN      ] LinearResampler.ConstantInputStaysConstant
+[       OK ] LinearResampler.ConstantInputStaysConstant (0 ms)
+[----------] 1 test from LinearResampler (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LinearResampler.ConstantInputStaysConstant" end time: Nov 29 21:53 +03
+"LinearResampler.ConstantInputStaysConstant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/53 Testing: AmDemodulator.RecoversEnvelopeAmplitude
+33/53 Test: AmDemodulator.RecoversEnvelopeAmplitude
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator" "--gtest_filter=AmDemodulator.RecoversEnvelopeAmplitude" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"AmDemodulator.RecoversEnvelopeAmplitude" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = AmDemodulator.RecoversEnvelopeAmplitude
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AmDemodulator
+[ RUN      ] AmDemodulator.RecoversEnvelopeAmplitude
+[       OK ] AmDemodulator.RecoversEnvelopeAmplitude (4 ms)
+[----------] 1 test from AmDemodulator (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AmDemodulator.RecoversEnvelopeAmplitude" end time: Nov 29 21:53 +03
+"AmDemodulator.RecoversEnvelopeAmplitude" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/53 Testing: AmDemodulator.RejectsInvalidRate
+34/53 Test: AmDemodulator.RejectsInvalidRate
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator" "--gtest_filter=AmDemodulator.RejectsInvalidRate" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"AmDemodulator.RejectsInvalidRate" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = AmDemodulator.RejectsInvalidRate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AmDemodulator
+[ RUN      ] AmDemodulator.RejectsInvalidRate
+[       OK ] AmDemodulator.RejectsInvalidRate (0 ms)
+[----------] 1 test from AmDemodulator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"AmDemodulator.RejectsInvalidRate" end time: Nov 29 21:53 +03
+"AmDemodulator.RejectsInvalidRate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/53 Testing: FmDemodulator.RecoversInstantaneousFrequencyDeviation
+35/53 Test: FmDemodulator.RecoversInstantaneousFrequencyDeviation
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator" "--gtest_filter=FmDemodulator.RecoversInstantaneousFrequencyDeviation" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FmDemodulator.RecoversInstantaneousFrequencyDeviation" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FmDemodulator.RecoversInstantaneousFrequencyDeviation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FmDemodulator
+[ RUN      ] FmDemodulator.RecoversInstantaneousFrequencyDeviation
+[       OK ] FmDemodulator.RecoversInstantaneousFrequencyDeviation (4 ms)
+[----------] 1 test from FmDemodulator (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FmDemodulator.RecoversInstantaneousFrequencyDeviation" end time: Nov 29 21:53 +03
+"FmDemodulator.RecoversInstantaneousFrequencyDeviation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/53 Testing: FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies
+36/53 Test: FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator" "--gtest_filter=FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FmDemodulator
+[ RUN      ] FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies
+[       OK ] FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies (36 ms)
+[----------] 1 test from FmDemodulator (36 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (36 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies" end time: Nov 29 21:53 +03
+"FmDemodulator.DeemphasisAttenuatesHighAudioFrequencies" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/53 Testing: FmDemodulator.RejectsInvalidConfig
+37/53 Test: FmDemodulator.RejectsInvalidConfig
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator" "--gtest_filter=FmDemodulator.RejectsInvalidConfig" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"FmDemodulator.RejectsInvalidConfig" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = FmDemodulator.RejectsInvalidConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FmDemodulator
+[ RUN      ] FmDemodulator.RejectsInvalidConfig
+[       OK ] FmDemodulator.RejectsInvalidConfig (0 ms)
+[----------] 1 test from FmDemodulator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"FmDemodulator.RejectsInvalidConfig" end time: Nov 29 21:53 +03
+"FmDemodulator.RejectsInvalidConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/53 Testing: SignalProcessor.FmPipelineRecoversAudioTone
+38/53 Test: SignalProcessor.FmPipelineRecoversAudioTone
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor" "--gtest_filter=SignalProcessor.FmPipelineRecoversAudioTone" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SignalProcessor.FmPipelineRecoversAudioTone" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SignalProcessor.FmPipelineRecoversAudioTone
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SignalProcessor
+[ RUN      ] SignalProcessor.FmPipelineRecoversAudioTone
+[       OK ] SignalProcessor.FmPipelineRecoversAudioTone (299 ms)
+[----------] 1 test from SignalProcessor (299 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (299 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.30 sec
+----------------------------------------------------------
+Test Passed.
+"SignalProcessor.FmPipelineRecoversAudioTone" end time: Nov 29 21:53 +03
+"SignalProcessor.FmPipelineRecoversAudioTone" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/53 Testing: SignalProcessor.AmPipelineRecoversAudioTone
+39/53 Test: SignalProcessor.AmPipelineRecoversAudioTone
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor" "--gtest_filter=SignalProcessor.AmPipelineRecoversAudioTone" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SignalProcessor.AmPipelineRecoversAudioTone" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SignalProcessor.AmPipelineRecoversAudioTone
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SignalProcessor
+[ RUN      ] SignalProcessor.AmPipelineRecoversAudioTone
+[       OK ] SignalProcessor.AmPipelineRecoversAudioTone (288 ms)
+[----------] 1 test from SignalProcessor (288 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (288 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.29 sec
+----------------------------------------------------------
+Test Passed.
+"SignalProcessor.AmPipelineRecoversAudioTone" end time: Nov 29 21:53 +03
+"SignalProcessor.AmPipelineRecoversAudioTone" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/53 Testing: SignalProcessor.SurvivesModerateNoise
+40/53 Test: SignalProcessor.SurvivesModerateNoise
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor" "--gtest_filter=SignalProcessor.SurvivesModerateNoise" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SignalProcessor.SurvivesModerateNoise" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SignalProcessor.SurvivesModerateNoise
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SignalProcessor
+[ RUN      ] SignalProcessor.SurvivesModerateNoise
+[       OK ] SignalProcessor.SurvivesModerateNoise (586 ms)
+[----------] 1 test from SignalProcessor (586 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (586 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.59 sec
+----------------------------------------------------------
+Test Passed.
+"SignalProcessor.SurvivesModerateNoise" end time: Nov 29 21:53 +03
+"SignalProcessor.SurvivesModerateNoise" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/53 Testing: SignalProcessor.BlockBoundariesDoNotChangeOutput
+41/53 Test: SignalProcessor.BlockBoundariesDoNotChangeOutput
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor" "--gtest_filter=SignalProcessor.BlockBoundariesDoNotChangeOutput" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SignalProcessor.BlockBoundariesDoNotChangeOutput" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SignalProcessor.BlockBoundariesDoNotChangeOutput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SignalProcessor
+[ RUN      ] SignalProcessor.BlockBoundariesDoNotChangeOutput
+[       OK ] SignalProcessor.BlockBoundariesDoNotChangeOutput (17 ms)
+[----------] 1 test from SignalProcessor (17 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (17 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"SignalProcessor.BlockBoundariesDoNotChangeOutput" end time: Nov 29 21:53 +03
+"SignalProcessor.BlockBoundariesDoNotChangeOutput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/53 Testing: SignalProcessor.ReportsRatePlan
+42/53 Test: SignalProcessor.ReportsRatePlan
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor" "--gtest_filter=SignalProcessor.ReportsRatePlan" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SignalProcessor.ReportsRatePlan" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SignalProcessor.ReportsRatePlan
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SignalProcessor
+[ RUN      ] SignalProcessor.ReportsRatePlan
+[       OK ] SignalProcessor.ReportsRatePlan (0 ms)
+[----------] 1 test from SignalProcessor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SignalProcessor.ReportsRatePlan" end time: Nov 29 21:53 +03
+"SignalProcessor.ReportsRatePlan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/53 Testing: SignalProcessor.RejectsInvalidConfiguration
+43/53 Test: SignalProcessor.RejectsInvalidConfiguration
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor" "--gtest_filter=SignalProcessor.RejectsInvalidConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"SignalProcessor.RejectsInvalidConfiguration" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = SignalProcessor.RejectsInvalidConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SignalProcessor
+[ RUN      ] SignalProcessor.RejectsInvalidConfiguration
+[       OK ] SignalProcessor.RejectsInvalidConfiguration (0 ms)
+[----------] 1 test from SignalProcessor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SignalProcessor.RejectsInvalidConfiguration" end time: Nov 29 21:53 +03
+"SignalProcessor.RejectsInvalidConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/53 Testing: WavWriter.WritesValidHeaderAndSamples
+44/53 Test: WavWriter.WritesValidHeaderAndSamples
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer" "--gtest_filter=WavWriter.WritesValidHeaderAndSamples" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"WavWriter.WritesValidHeaderAndSamples" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = WavWriter.WritesValidHeaderAndSamples
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WavWriter
+[ RUN      ] WavWriter.WritesValidHeaderAndSamples
+[       OK ] WavWriter.WritesValidHeaderAndSamples (0 ms)
+[----------] 1 test from WavWriter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"WavWriter.WritesValidHeaderAndSamples" end time: Nov 29 21:53 +03
+"WavWriter.WritesValidHeaderAndSamples" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/53 Testing: WavWriter.ClipsOutOfRangeSamples
+45/53 Test: WavWriter.ClipsOutOfRangeSamples
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer" "--gtest_filter=WavWriter.ClipsOutOfRangeSamples" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"WavWriter.ClipsOutOfRangeSamples" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = WavWriter.ClipsOutOfRangeSamples
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WavWriter
+[ RUN      ] WavWriter.ClipsOutOfRangeSamples
+[       OK ] WavWriter.ClipsOutOfRangeSamples (0 ms)
+[----------] 1 test from WavWriter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"WavWriter.ClipsOutOfRangeSamples" end time: Nov 29 21:53 +03
+"WavWriter.ClipsOutOfRangeSamples" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/53 Testing: WavWriter.SupportsStereoInterleaving
+46/53 Test: WavWriter.SupportsStereoInterleaving
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer" "--gtest_filter=WavWriter.SupportsStereoInterleaving" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"WavWriter.SupportsStereoInterleaving" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = WavWriter.SupportsStereoInterleaving
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WavWriter
+[ RUN      ] WavWriter.SupportsStereoInterleaving
+[       OK ] WavWriter.SupportsStereoInterleaving (0 ms)
+[----------] 1 test from WavWriter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"WavWriter.SupportsStereoInterleaving" end time: Nov 29 21:53 +03
+"WavWriter.SupportsStereoInterleaving" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/53 Testing: WavWriter.RejectsInvalidArguments
+47/53 Test: WavWriter.RejectsInvalidArguments
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer" "--gtest_filter=WavWriter.RejectsInvalidArguments" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"WavWriter.RejectsInvalidArguments" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = WavWriter.RejectsInvalidArguments
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WavWriter
+[ RUN      ] WavWriter.RejectsInvalidArguments
+[       OK ] WavWriter.RejectsInvalidArguments (0 ms)
+[----------] 1 test from WavWriter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"WavWriter.RejectsInvalidArguments" end time: Nov 29 21:53 +03
+"WavWriter.RejectsInvalidArguments" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/53 Testing: WavWriter.RejectsPartialFrameWrite
+48/53 Test: WavWriter.RejectsPartialFrameWrite
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer" "--gtest_filter=WavWriter.RejectsPartialFrameWrite" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"WavWriter.RejectsPartialFrameWrite" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = WavWriter.RejectsPartialFrameWrite
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WavWriter
+[ RUN      ] WavWriter.RejectsPartialFrameWrite
+[       OK ] WavWriter.RejectsPartialFrameWrite (0 ms)
+[----------] 1 test from WavWriter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"WavWriter.RejectsPartialFrameWrite" end time: Nov 29 21:53 +03
+"WavWriter.RejectsPartialFrameWrite" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/53 Testing: UmbrellaHeader.ExposesCoreDspAndSyntheticSource
+49/53 Test: UmbrellaHeader.ExposesCoreDspAndSyntheticSource
+Command: "/home/idil/Documents/sdr-realtime-am/build/tests/test_umbrella_header" "--gtest_filter=UmbrellaHeader.ExposesCoreDspAndSyntheticSource" "--gtest_also_run_disabled_tests"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"UmbrellaHeader.ExposesCoreDspAndSyntheticSource" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UmbrellaHeader.ExposesCoreDspAndSyntheticSource
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UmbrellaHeader
+[ RUN      ] UmbrellaHeader.ExposesCoreDspAndSyntheticSource
+[       OK ] UmbrellaHeader.ExposesCoreDspAndSyntheticSource (3 ms)
+[----------] 1 test from UmbrellaHeader (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"UmbrellaHeader.ExposesCoreDspAndSyntheticSource" end time: Nov 29 21:53 +03
+"UmbrellaHeader.ExposesCoreDspAndSyntheticSource" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/53 Testing: receiver_smoke_fm
+50/53 Test: receiver_smoke_fm
+Command: "/home/idil/Documents/sdr-realtime-am/build/sdr-receiver" "--source" "synthetic" "--mode" "fm" "--duration" "1" "--wav" "/home/idil/Documents/sdr-realtime-am/build/tests/smoke_fm.wav" "--spectrum"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"receiver_smoke_fm" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Source    : SyntheticSignalSource  (center=100 MHz, fs=2.048 MS/s, gain=AGC)
+Mode      : FM
+Channel   : offset -250.0 kHz, bandwidth 200.0 kHz
+DSP       : RF decimation x4 -> 512.0 kS/s -> audio 48.0 kS/s
+Output    : WAV /home/idil/Documents/sdr-realtime-am/build/tests/smoke_fm.wav
+
+
+Received  : 2048000 IQ samples (1.0 s)
+Audio     : 47999 frames at 48000.0 Hz, RMS 0.3186
+WAV       : /home/idil/Documents/sdr-realtime-am/build/tests/smoke_fm.wav (47999 frames)
+<end of output>
+Test time =   0.34 sec
+----------------------------------------------------------
+Test Passed.
+"receiver_smoke_fm" end time: Nov 29 21:53 +03
+"receiver_smoke_fm" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/53 Testing: receiver_smoke_am
+51/53 Test: receiver_smoke_am
+Command: "/home/idil/Documents/sdr-realtime-am/build/sdr-receiver" "--source" "synthetic" "--mode" "am" "--duration" "1" "--wav" "/home/idil/Documents/sdr-realtime-am/build/tests/smoke_am.wav"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"receiver_smoke_am" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Source    : SyntheticSignalSource  (center=100 MHz, fs=2.048 MS/s, gain=AGC)
+Mode      : AM
+Channel   : offset -50.0 kHz, bandwidth 10.0 kHz
+DSP       : RF decimation x32 -> 64.0 kS/s -> audio 48.0 kS/s
+Output    : WAV /home/idil/Documents/sdr-realtime-am/build/tests/smoke_am.wav
+
+t=1.0 s  peak -6.0 dB @ 99.950 MHz  audio 0.702
+
+Received  : 2048000 IQ samples (1.000 s)
+Audio     : 48000 frames at 48000.000 Hz, RMS 0.1738
+WAV       : /home/idil/Documents/sdr-realtime-am/build/tests/smoke_am.wav (48000 frames)
+<end of output>
+Test time =   0.36 sec
+----------------------------------------------------------
+Test Passed.
+"receiver_smoke_am" end time: Nov 29 21:53 +03
+"receiver_smoke_am" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/53 Testing: receiver_help
+52/53 Test: receiver_help
+Command: "/home/idil/Documents/sdr-realtime-am/build/sdr-receiver" "--help"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"receiver_help" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+Real-time AM/FM SDR receiver 1.0.0
+
+Usage: /home/idil/Documents/sdr-realtime-am/build/sdr-receiver [options]
+
+Sources
+  --source synthetic|rtl   sample source (default: synthetic)
+  --list                   list RTL-SDR devices and exit
+  --device N               RTL-SDR device index (default: 0)
+
+Tuning
+  --mode am|fm             demodulation mode (default: fm)
+  --freq MHz               center frequency (default: 100.0)
+  --rate MSPS              sample rate (default: 2.048)
+  --offset kHz             carrier offset within the captured band
+                           (default: -250 kHz FM, -50 kHz AM)
+  --bandwidth kHz          RF channel bandwidth override
+  --audio-bandwidth kHz    audio low-pass cutoff override
+  --deviation kHz          FM peak deviation (default: 75)
+
+Synthetic signal
+  --audio-freq Hz          modulating tone (default: 1000)
+  --noise STDDEV           AWGN per I/Q component (default: 0)
+  --gain-db DB             RTL-SDR tuner gain (default: AGC)
+  --agc / --no-agc         enable/disable RTL-SDR AGC
+
+Output
+  --duration SECONDS       run time, 0 = until Ctrl-C (default: 5)
+  --wav FILE               record demodulated audio to a WAV file
+  --play                   play audio through PortAudio
+  --spectrum               print a live ASCII spectrum
+  --fft N                  FFT size for the spectrum display (default: 2048)
+  --version                show the version and exit
+  --help                   show this help
+
+Examples
+  /home/idil/Documents/sdr-realtime-am/build/sdr-receiver --source synthetic --mode fm --duration 5 --wav fm.wav
+  /home/idil/Documents/sdr-realtime-am/build/sdr-receiver --source rtl --freq 100.1 --mode fm --play --spectrum
+  /home/idil/Documents/sdr-realtime-am/build/sdr-receiver --source rtl --freq 0.999 --mode am --play
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"receiver_help" end time: Nov 29 21:53 +03
+"receiver_help" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/53 Testing: receiver_version
+53/53 Test: receiver_version
+Command: "/home/idil/Documents/sdr-realtime-am/build/sdr-receiver" "--version"
+Directory: /home/idil/Documents/sdr-realtime-am/build/tests
+"receiver_version" start time: Nov 29 21:53 +03
+Output:
+----------------------------------------------------------
+sdr-receiver 1.0.0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"receiver_version" end time: Nov 29 21:53 +03
+"receiver_version" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 29 21:53 +03

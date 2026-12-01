@@ -1,0 +1,5 @@
+if(EXISTS "/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor[1]_tests.cmake")
+  include("/home/idil/Documents/sdr-realtime-am/build/tests/test_signal_processor[1]_tests.cmake")
+else()
+  add_test(test_signal_processor_NOT_BUILT test_signal_processor_NOT_BUILT)
+endif()

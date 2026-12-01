@@ -1,0 +1,7 @@
+38:SignalProcessor.FmPipelineRecoversAudioTone
+39:SignalProcessor.AmPipelineRecoversAudioTone
+40:SignalProcessor.SurvivesModerateNoise
+41:SignalProcessor.BlockBoundariesDoNotChangeOutput
+42:SignalProcessor.ReportsRatePlan
+49:receiver_smoke_fm
+50:receiver_smoke_am

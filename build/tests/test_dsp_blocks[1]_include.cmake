@@ -1,0 +1,5 @@
+if(EXISTS "/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks[1]_tests.cmake")
+  include("/home/idil/Documents/sdr-realtime-am/build/tests/test_dsp_blocks[1]_tests.cmake")
+else()
+  add_test(test_dsp_blocks_NOT_BUILT test_dsp_blocks_NOT_BUILT)
+endif()

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsdr_audio.a CMakeFiles/sdr_audio.dir/src/audio/AudioOutput.cpp.o
+/usr/bin/ranlib libsdr_audio.a

@@ -1,0 +1,5 @@
+if(EXISTS "/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer[1]_tests.cmake")
+  include("/home/idil/Documents/sdr-realtime-am/build/tests/test_wav_writer[1]_tests.cmake")
+else()
+  add_test(test_wav_writer_NOT_BUILT test_wav_writer_NOT_BUILT)
+endif()

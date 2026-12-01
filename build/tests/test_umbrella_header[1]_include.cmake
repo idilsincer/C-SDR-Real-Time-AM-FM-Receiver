@@ -1,0 +1,5 @@
+if(EXISTS "/home/idil/Documents/sdr-realtime-am/build/tests/test_umbrella_header[1]_tests.cmake")
+  include("/home/idil/Documents/sdr-realtime-am/build/tests/test_umbrella_header[1]_tests.cmake")
+else()
+  add_test(test_umbrella_header_NOT_BUILT test_umbrella_header_NOT_BUILT)
+endif()

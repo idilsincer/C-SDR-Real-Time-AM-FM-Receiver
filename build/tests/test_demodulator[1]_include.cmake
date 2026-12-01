@@ -1,0 +1,5 @@
+if(EXISTS "/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator[1]_tests.cmake")
+  include("/home/idil/Documents/sdr-realtime-am/build/tests/test_demodulator[1]_tests.cmake")
+else()
+  add_test(test_demodulator_NOT_BUILT test_demodulator_NOT_BUILT)
+endif()

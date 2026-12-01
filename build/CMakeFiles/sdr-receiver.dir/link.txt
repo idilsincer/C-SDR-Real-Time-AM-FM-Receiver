@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/sdr-receiver.dir/link.d "CMakeFiles/sdr-receiver.dir/src/app/main.cpp.o" -o sdr-receiver  libsdr_core.a libsdr_audio.a libsdr_core.a /usr/lib/libfftw3f.so /usr/lib/libportaudio.so /usr/lib/libasound.so -lm /usr/lib/libpthread.a
